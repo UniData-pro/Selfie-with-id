@@ -1,22 +1,59 @@
 # Selfie Identity Dataset - 2 ID photo, 13 selfie
 
-The dataset contains **65,000+** photo of more than **5,000** people from **40** countries, making it a valuable resource for exploring and developing **identity verification** solutions. This collection serves as a valuable resource for researchers and developers working on **biometric verification** solutions, especially in areas like **facial recognition** and **financial services**. 
 
-By utilizing this dataset, researchers can develop more robust **re-identification** algorithms, a key factor in ensuring privacy and security in various applications. - **[Get the data](https://unidata.pro/datasets/selfie-with-id/?utm_source=github&utm_medium=referral&utm_campaign=selfie-with-id)**
+Selfie with ID Dataset pairs **13 selfies** of a person with **2 photos of the person from 2 different ID documents (e.g. a passport photo)**. It is built for **face matching, KYC and re-identification**: training and benchmarking models that verify a live selfie against an ID photo. – **[Get the full dataset](https://unidata.pro/datasets/selfie-with-id/?utm_source=github&utm_medium=referral&utm_campaign=selfie-with-id)**
 
 ## Example of photos in the dataset
-![](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F22059654%2F1014bc8e62e232cc2ecb28e7d8ccdc3c%2F.png?generation=1730863166146276&alt=media)
 
-This dataset offers a opportunity to explore re-identification challenges by providing **13 selfies** of individuals against diverse backgrounds with different lighting, paired with **2 ID photos** from different document types. 
+![selfieID](https://cdn-uploads.huggingface.co/production/uploads/66b9a1accb3c168701cb4c5a/ev91UMhtKtsiIEfqQMQFY.png)
 
-## 💵 Buy the Dataset: This is a limited preview of the data. To access the full dataset, please contact us at [https://unidata.pro](https://unidata.pro/datasets/selfie-with-id/?utm_source=github&utm_medium=referral&utm_campaign=selfie-with-id) to discuss your requirements and pricing options.
+## Dataset at a glance
+| | |
+|---|---|
+| Sets (people) | 4,629 |
+| Files | 69,435 (15 per set: 2 ID + 13 selfies) |
+| Countries | 99 |
+| Age | 12–74 years, median 28 |
+| Gender | Female 54% · Male 46% |
+| Formats | JPG 99.9%, HEIC, PNG |
+| Documents | passports, ID cards, driver licenses, student cards and other IDs |
 
-## Metadata for the dataset
-Devices: **Samsung M31, Infinix note11, Tecno Pop 7, Samsung A05, Iphone 15 Pro Max and other**
+## Demographics (by set)
+**Age:** <18 – 1.5% · 18–24 – 31.1% · 25–34 – 40.5% · 35–44 – 20.2% · 45–54 – 5.6% · 55+ – 1.2%
 
-Resolution: **1000 x 750** and higher
-![](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F22059654%2F0f1a70b3b5056e2610f22499cac19c7f%2FFrame%20136.png?generation=1730588713101089&alt=media)
+**Ethnicity:** European 77.6% · Hispanic 11.6% · African 5.9% · Asian 3.7% · Middle Eastern 1.0%
 
-This dataset enables the development of more robust and reliable authentication systems, ultimately contributing to enhancing customer onboarding experiences by streamlining verification processes, minimizing fraud, and improving overall security measures for a wide range of services, including online platforms, financial institutions, and government agencies.
+**Continents:** Europe 76.4% · South America 10.9% · Africa 5.6% · Asia 4.4% · North America 2.8%
 
-## 🌐 [UniData](https://unidata.pro/datasets/selfie-with-id/?utm_source=github&utm_medium=referral&utm_campaign=selfie-with-id) provides high-quality datasets, content moderation, data collection and annotation for your AI/ML projects 
+![selfie_meta](https://cdn-uploads.huggingface.co/production/uploads/66b9a1accb3c168701cb4c5a/xfsqgBGE5qL93UCqEBe_i.png)
+
+## 💵 Buy the Dataset
+This is a limited preview: 10 sets with metadata in `Selfie_ID.csv`. To access the full dataset, please contact us at [https://unidata.pro](https://unidata.pro/datasets/selfie-with-id/?utm_source=github&utm_medium=referral&utm_campaign=selfie-with-id) to discuss your requirements and pricing options.
+
+## Metadata
+
+| Field | Description |
+|---|---|
+| `photo_id` | Unique identifier of the photo |
+| `set_id` | Identifier of the set; groups the 15 photos of one person (2 ID + 13 selfies) |
+| `file_role` | Type of photo: `id` (photo from an ID document) or `selfie` |
+| `file_index` | Number of the photo within its type: 1–2 for ID photos, 1–13 for selfies |
+| `file_format` | Image format: JPG, HEIC or PNG |
+| `width` / `height` | Image size in pixels |
+| `age` | Age of the person at the time the selfies were taken |
+| `gender` | Gender of the person: Female or Male |
+| `country_code` | Country of the person, 2-letter ISO code |
+| `ethnicity` | Ethnicity of the person: European, Hispanic, African, Asian or Middle Eastern |
+| `device_model` | Phone model used to take the photos (available for part of the sets) |
+| `worker_id` | Identifier of the contributor who submitted the set |
+
+The preview CSV uses a simplified one-row-per-set format.
+
+## Use cases
+- KYC and remote onboarding in banks and fintech
+- SIM registration and subscriber verification
+- Digital identity in e-government services
+- Training and benchmarking face verification and re-ID models
+
+## How was the dataset collected?
+Via crowdsourcing platforms; sets were checked for image quality.
